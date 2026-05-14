@@ -1,0 +1,18 @@
+[project]
+name = "jsfetch"
+version = "0.1.0"
+description = "Fetch and render JavaScript-heavy web pages, output clean text or HTML."
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp[cli]>=1.0"]
+
+[project.scripts]
+jsfetch = "jsfetch.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
